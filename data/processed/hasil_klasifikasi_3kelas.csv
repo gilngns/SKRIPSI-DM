@@ -1,0 +1,5 @@
+Sisi,Model,Macro-F1,Balanced acc,Recall acc_penuh,Recall acc_sebagian,Recall ditolak
+User,Random Forest,0.501,0.516,0.878,0.022,0.65
+User,XGBoost,0.513,0.56,0.806,0.076,0.798
+Admin,Random Forest,0.577,0.572,0.892,0.163,0.661
+Admin,XGBoost,0.622,0.66,0.845,0.37,0.767

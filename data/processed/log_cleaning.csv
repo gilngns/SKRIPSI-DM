@@ -1,0 +1,10 @@
+aturan,tabel,baris_dibuang
+"user dummy (900004, 900007, 999999)",users,3
+daftar_pengajuan milik user dummy,daftar_pengajuan,1
+id_aktivasi 999999,aktivasi_pengajuan,1
+daftar_pengajuan pada aktivasi dummy,daftar_pengajuan,0
+barang bernama 'Barang dihapus%',barang,13
+barang_pengajuan untuk 'Barang dihapus%',barang_pengajuan,367
+barang_pengajuan_lainnya bernama 'Barang dihapus%',barang_pengajuan_lainnya,0
+barang_pengajuan yatim (induk dummy),barang_pengajuan,0
+barang_pengajuan_lainnya yatim (induk dummy),barang_pengajuan_lainnya,4

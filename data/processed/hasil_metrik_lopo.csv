@@ -1,0 +1,9 @@
+Sisi,Model,MAE,RMSE,R2,R2 log,Galat relatif median,MAE vol<=100,MAE baris dipangkas
+Model 1 (User),Baseline: rata-rata diajukan historis,62.206,409.231,0.738,0.094,0.833,24.964,81.646
+Model 1 (User),Multiple Linear Regression,76.764,554.561,0.518,-1.681,0.857,19.69,193.356
+Model 1 (User),Random Forest,89.826,406.765,0.741,-0.468,0.85,57.649,90.814
+Model 1 (User),XGBoost,164.41,559.587,0.509,-1.007,1.808,127.655,152.779
+Model 2 (Admin),Baseline: ACC = diajukan,1.85,25.849,0.999,0.96,0.0,0.422,54.029
+Model 2 (Admin),Multiple Linear Regression,14.804,43.394,0.997,-1.529,0.833,11.955,32.57
+Model 2 (Admin),Random Forest,11.097,111.308,0.981,0.832,0.395,5.403,32.83
+Model 2 (Admin),XGBoost,8.251,65.458,0.993,0.669,0.327,4.248,44.101

@@ -1,0 +1,9 @@
+Sisi,Model,Versi,PR-AUC,ROC-AUC,Precision,Recall,F1
+User,Random Forest,default,0.6295,0.8524,0.5467,0.5975,0.571
+User,Random Forest,tuning,0.6447,0.8591,0.5142,0.7028,0.5939
+User,XGBoost,default,0.6631,0.8603,0.4917,0.7368,0.5898
+User,XGBoost,tuning,0.6682,0.8616,0.4775,0.7539,0.5846
+Admin,Random Forest,default,0.6733,0.8806,0.6199,0.6161,0.618
+Admin,Random Forest,tuning,0.6785,0.8846,0.5955,0.661,0.6266
+Admin,XGBoost,default,0.7011,0.8889,0.5449,0.7415,0.6282
+Admin,XGBoost,tuning,0.6933,0.8852,0.5524,0.726,0.6274
